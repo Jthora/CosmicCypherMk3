@@ -1,0 +1,24 @@
+{
+  "title": "CosmicCypherMk3: A Universal Symbolic Framework for Cosmic, Emotional, and Logical Systems",
+  "version": "v1.0.1",
+  "description": "<p>The Cosmic Cypher Mk3 infographic, released under the Creative Commons Zero (CC0 1.0) public-domain dedication as a defensive publication.</p><p>This version corrects the water line in the waveform panel: 2.45 GHz is the microwave heating band, set aside for industrial, scientific and medical use, and liquid water's dielectric relaxation lies near 20 GHz at room temperature. Earlier version: 10.5281/zenodo.14357306.</p>",
+  "license": "cc-zero",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "the maker of the hand-drawn sheets"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14357306",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/Jthora/CosmicCypherMk3/tree/v1.0.1",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # The Mk3 Cosmic Cypher - Universal Symbology
 ## Creative Commons Zero Defensive Publication
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14357306.svg)](https://doi.org/10.5281/zenodo.14357306)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14357300.svg)](https://doi.org/10.5281/zenodo.14357300)
 ### CosmicCypherMk3: A Universal Symbolic Framework for Cosmic, Emotional, and Logical Systems
 ---
 
@@ -94,6 +94,11 @@ The Cosmic Cypher Mk3 is a highly detailed infographic that integrates **univers
    Create derivative works by incorporating parts of the system into your own research, artwork, or technological applications.
 3. **Collaborate:**  
    Join open-source projects or discussions to expand the framework into new fields, such as Emotional AI or universal symbolic systems.
+
+---
+
+## **Corrections:**  
+**v1.0.1 (25 Dec 2026):** the waveform panel's line "Resonance Frequency of Water: 2.45 GHz" is corrected. 2.45 GHz is the microwave heating band, set aside for industrial, scientific and medical use; liquid water's dielectric relaxation lies near 20 GHz at room temperature. The panel now reads "Microwave Heating Band: 2.45 GHz", "Water's Dielectric Relaxation: ~20 GHz" and "Human Body: ~70% Water", in all three sizes of the sheet. The earlier version stays archived at [10.5281/zenodo.14357306](https://doi.org/10.5281/zenodo.14357306); the DOI above always resolves to the newest version.
 
 ---
 
