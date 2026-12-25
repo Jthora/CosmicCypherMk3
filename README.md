@@ -104,7 +104,7 @@ The Cosmic Cypher Mk3 is a highly detailed infographic that integrates **univers
 
 ## **Attribution (Optional):**  
 If you choose to attribute, please credit:  
-**Jordan Traña - Archangel Agency, LLC**  
+**Jordan Traña (Jono Tho'ra) - Archangel Agency, LLC**  
 
 Feel free to share your adaptations, uses, or feedback to contribute to the evolution of the Cosmic Cypher system.
 
